@@ -12,6 +12,7 @@ const sidebars = {
         'get-started/how-kite-works',
         'get-started/ways-to-use-kite',
         'get-started/kite-for-chatgpt',
+        'get-started/kite-mcp',
         'get-started/quickstart',
       ],
     },

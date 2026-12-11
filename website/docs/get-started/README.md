@@ -11,6 +11,7 @@ Welcome to Kite. Kite is your AI marketer in Slack. It researches your business,
 
 - **[Add Kite to Slack](/get-started/add-kite-to-slack)**: sign in, connect Kite to your workspace, and invite it to a channel.
 - **[How Kite works](/get-started/how-kite-works)**: what Kite does on its own, what it does when asked, and where credits fit in.
+- **[Connect Kite to AI agents with MCP](/get-started/kite-mcp)**: connect Kite to ChatGPT, Claude, Claude Code, Codex, and other MCP clients.
 - **[Quickstart: From adding Kite to your first shipped work](/get-started/quickstart)**: the first conversation, the first draft, the first publish.
 
 ## Where to go next

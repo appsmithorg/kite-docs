@@ -14,6 +14,7 @@ Every page below is also served as raw Markdown. Append .md to a page URL to get
 - [How Kite works](https://docs.kite.ai/get-started/how-kite-works): what Kite does on its own, what it does when asked, and how credits are used.
 - [Ways to work with Kite](https://docs.kite.ai/get-started/ways-to-use-kite): Slack, the browser workspace, email, and ChatGPT, and what you can do from each.
 - [Kite for ChatGPT](https://docs.kite.ai/get-started/kite-for-chatgpt): connect the Kite app (by Appsmith, Inc.) in ChatGPT to check on Kite's work, read site analytics, and request, merge, and publish website changes.
+- [Connect Kite to AI agents with MCP](https://docs.kite.ai/get-started/kite-mcp): connect Kite's MCP server to ChatGPT, Claude, Claude Code, Codex, and other MCP clients.
 - [Quickstart](https://docs.kite.ai/get-started/quickstart): from adding Kite to your first shipped work.
 
 ## Working with Kite in Slack
