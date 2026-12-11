@@ -5,7 +5,7 @@ description: Work with Kite in Slack, in the browser workspace, by email, or in 
 
 # Ways to Work with Kite
 
-You can reach Kite in four places. They all talk to the same Kite, with the same knowledge of your business, the same work in progress, and the same credits.
+You can reach Kite through several channels. They all connect to the same Kite teams, work in progress, and credits.
 
 | Where | Best for |
 |---|---|
@@ -13,6 +13,7 @@ You can reach Kite in four places. They all talk to the same Kite, with the same
 | **Browser workspace** | Hands-on website editing, publishing, analytics, experiments, integrations, and billing |
 | **Email** | Forwarding things to Kite, and working with Kite when you're away from Slack |
 | **ChatGPT** | Checking on Kite's work, your site's numbers, and quick website changes without leaving ChatGPT |
+| **Other AI agents** | Connecting compatible assistants such as Claude, Claude Code, or Codex to Kite through MCP |
 
 ## Slack
 
@@ -37,7 +38,11 @@ Kite reads each email and decides what it needs. It might reply, forward it, sta
 
 ## ChatGPT
 
-Connect the **Kite** app in ChatGPT to check on Kite's work, read your site's analytics, and request, merge, and publish website changes. ChatGPT asks you to confirm before it changes anything. See [Kite for ChatGPT](/get-started/kite-for-chatgpt).
+Connect the official **Kite** app in ChatGPT to check on Kite's work, read your site's analytics, and request, merge, and publish website changes. ChatGPT asks you to confirm before it changes anything. See [Kite for ChatGPT](/get-started/kite-for-chatgpt). You can also connect Kite's MCP server to other compatible agents; see [Connect Kite to AI agents with MCP](/get-started/kite-mcp).
+
+## Other AI agents
+
+Connect Kite's MCP server to compatible agents such as Claude, Claude Code, and Codex. See [Connect Kite to AI agents with MCP](/get-started/kite-mcp) for setup steps.
 
 ## What you can do where
 
